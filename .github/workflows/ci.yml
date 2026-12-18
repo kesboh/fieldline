@@ -1,0 +1,71 @@
+name: CI
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: npm test
+      - name: Verify the standalone build is current
+        run: git diff --exit-code --stat -- dist/index.html
+
+  windows-package:
+    needs: test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Build and verify the Windows x64 package
+        shell: pwsh
+        run: |
+          ./desktop/build.ps1
+          git diff --exit-code -- dist/index.html
+          if ($LASTEXITCODE) { throw 'Windows build differs from the tested HTML.' }
+          $dir = Join-Path $env:RUNNER_TEMP 'fieldline-package'
+          Expand-Archive -LiteralPath desktop/dist/Fieldline-WebView2-win-x64.zip -DestinationPath $dir
+          if ((Get-ChildItem -LiteralPath $dir -Force).Count -ne 2) { throw 'Unexpected ZIP contents.' }
+          foreach ($name in 'Fieldline.exe', 'LICENSES.txt') {
+            $file = Join-Path $dir $name
+            if ((Get-FileHash $file).Hash -ne (Get-FileHash "desktop/dist/$name").Hash) {
+              throw "Incorrect package entry $name"
+            }
+          }
+      - name: Verify the embedded calculator and all 55 comparison cases
+        run: node comparison/verify.mjs
+      - name: Update the download on main
+        shell: bash
+        run: |
+          set -euo pipefail
+          package=desktop/dist/Fieldline-WebView2-win-x64.zip
+          exe=desktop/dist/Fieldline.exe
+          git add -- "$exe" "$package"
+          if git diff --cached --quiet; then
+            echo "The Windows download is already current."
+            exit 0
+          fi
+          remote_head=$(git ls-remote --exit-code origin refs/heads/main | cut -f1)
+          if [[ "$remote_head" != "$GITHUB_SHA" ]]; then
+            echo "Main has moved on. Skipping this older package."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Windows x64 package for ${GITHUB_SHA:0:7}" -- "$exe" "$package"
+          git push origin HEAD:refs/heads/main

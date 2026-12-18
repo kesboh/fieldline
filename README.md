@@ -40,6 +40,10 @@ The [Sierra comparison](comparison/index.html#test) includes 16 coplanar cases, 
 
 ## Build and test
 
+[GitHub Actions](https://github.com/kesboh/fieldline/actions/workflows/ci.yml) runs the tests on every push and pull request and checks that `dist/index.html` matches the source. When changing the app, run `npm run build` and commit the updated HTML alongside your changes.
+
+After tests pass on `main`, the Windows job rebuilds the standalone EXE and ZIP, checks the archive and embedded HTML, and verifies all 55 comparison cases. It commits changed downloads only if `main` still points to the tested commit.
+
 Use Node.js 22.12 or later. The normal build has no npm dependencies. To refresh the Windows icon after editing [fieldline.svg](src/fieldline.svg), run `node scripts/icon.mjs` with the optional `sharp` package installed.
 
 ```powershell
