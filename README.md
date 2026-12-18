@@ -2,14 +2,14 @@
 
 Fieldline is an offline PCB trace impedance calculator for microstrip, stripline and coplanar waveguides. Model single-ended traces and differential pairs, inspect the cross-section, and find a width or gap for a target impedance. The browser and Windows editions share one self-contained HTML file and calculate locally.
 
-[Download standalone HTML](https://raw.githubusercontent.com/kesboh/fieldline/main/dist/index.html) · [Download Windows x64 ZIP](https://github.com/kesboh/fieldline/raw/refs/heads/main/desktop/dist/Fieldline-WebView2-win-x64.zip)
+[Download standalone HTML](https://raw.githubusercontent.com/kesboh/fieldline/main/dist/index.html) · [Download Windows x64 EXE](https://github.com/kesboh/fieldline/raw/refs/heads/main/desktop/dist/Fieldline.exe) · [ZIP with notices](https://github.com/kesboh/fieldline/raw/refs/heads/main/desktop/dist/Fieldline-WebView2-win-x64.zip)
 
 ![Fieldline showing a 370 µm coated microstrip calculated at 50.14 Ω](docs/fieldline.png)
 
 ## Run
 
 - Save [dist/index.html](dist/index.html) using GitHub’s **Download raw file** button, then open it in Chrome or Edge. You can also put that one file on a static host. It includes its own styles, scripts, worker and licenses. A server policy must allow its inline script and styles and a blob worker.
-- On Windows x64, extract [the ZIP](desktop/dist/Fieldline-WebView2-win-x64.zip) and run `Fieldline.exe` with `WebView2Loader.dll` beside it. The Microsoft Edge WebView2 Runtime is required.
+- On Windows x64, run `Fieldline.exe` directly. It needs the [Microsoft Edge WebView2 Runtime](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution). No companion DLL is needed.
 - For a local HTTP preview, run `npm start` and open [127.0.0.1:4174](http://127.0.0.1:4174/). Set `TRACE_PORT` to choose another port.
 
 ## Use
@@ -48,7 +48,9 @@ npm test
 ./desktop/build.ps1
 ```
 
-The PowerShell build regenerates the HTML, embeds it as a resource, and creates the executable, loader, notices and ZIP. On first run it retrieves pinned Zig and WebView2 SDK archives with SHA-256 checks. Build caches stay under `desktop/.build`.
+To build the Windows EXE, use Visual Studio 2022 or newer with the Desktop development with C++ workload and Windows SDK. Build Tools also works. Run the script in an x64 developer PowerShell or let it locate Visual Studio. The first build downloads and verifies the pinned WebView2 SDK in `desktop/.build`.
+
+The build embeds the HTML and license notices, links the WebView2 loader and C++ runtime statically, and writes `desktop/dist/Fieldline.exe`. The optional ZIP includes a readable copy of the notices.
 
 Run `npm test` to build the HTML and check the solver and workflows. Run `node scripts/edited.mjs` to print the example input collection.
 
@@ -60,7 +62,7 @@ node scripts/smoke.mjs --hosted
 node scripts/smoke.mjs --desktop
 ```
 
-The desktop check verifies the exact HTML bytes in the executable. The browser checks also produce screenshots under `dist`. WebView2 capture is optional with `--screenshot`.
+The desktop check verifies the embedded HTML and runs the EXE alone in a fresh directory with a separate temporary profile. The browser checks also produce screenshots under `dist`. WebView2 capture is optional with `--screenshot`.
 
 ## Sources and notices
 

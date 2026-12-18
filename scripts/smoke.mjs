@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
-import {mkdir,mkdtemp,writeFile,readFile} from 'node:fs/promises';
+import {mkdir,mkdtemp,writeFile,readFile,copyFile,readdir} from 'node:fs/promises';
 import {createServer} from 'node:net';
 import {pathToFileURL} from 'node:url';
 import {resolve} from 'node:path';
@@ -29,8 +29,13 @@ const hosted=process.argv.includes('--hosted')?(await import('./serve.mjs')).ser
 if(hosted&&!hosted.listening)await new Promise(done=>hosted.once('listening',done))
 const url=desktop?'https://traceimpedance.example/index.html':hosted?'http://127.0.0.1:'+hosted.address().port+'/':pathToFileURL(resolve('dist/index.html')).href
 if(desktop)assert.ok((await readFile(appPath)).includes(await readFile('dist/index.html')),'Embedded HTML differs from the web build')
-const child=desktop?spawn(resolve(appPath),[],{
-  windowsHide:true,env:{...process.env,WEBVIEW2_USER_DATA_FOLDER:profile,
+const standalone=desktop?await mkdtemp(resolve('desktop/.build/standalone-')):null
+if(desktop){
+  await copyFile(appPath,resolve(standalone,'Fieldline.exe'))
+  assert.deepEqual(await readdir(standalone),['Fieldline.exe'])
+}
+const child=desktop?spawn(resolve(standalone,'Fieldline.exe'),[],{
+  cwd:standalone,windowsHide:true,env:{...process.env,WEBVIEW2_USER_DATA_FOLDER:profile,
     WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS:`--remote-debugging-port=${port} --remote-debugging-address=127.0.0.1`}
 }):spawn('C:/Program Files/Google/Chrome/Application/chrome.exe',[
   '--headless','--disable-background-networking','--disable-extensions','--no-first-run',
@@ -262,6 +267,7 @@ try {
   await click('[data-action="remove:below:1"]')
   await checkStack(4)
   assert.deepEqual(errors,[])
+  if(desktop)assert.deepEqual(await readdir(standalone),['Fieldline.exe'])
   console.log('Passed',url)
 } finally {
   ws?.close()

@@ -1,6 +1,7 @@
 desktop/.build/
 desktop/dist/*
 !desktop/dist/Fieldline-WebView2-win-x64.zip
+!desktop/dist/Fieldline.exe
 dist/*
 !dist/index.html
 node_modules/
