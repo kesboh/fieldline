@@ -1,0 +1,4584 @@
+{
+  "formatVersion": 2,
+  "configurations": [
+    {
+      "id": "sierra-M1",
+      "name": "M1 · Bare microstrip · W 185 µm",
+      "recipeId": "G001",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-M2",
+      "name": "M2 · Bare microstrip · W 100 µm",
+      "recipeId": "G001",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.00009999999999999999,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-M3",
+      "name": "M3 · Bare microstrip · W 300 µm",
+      "recipeId": "G001",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.0003,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-M4",
+      "name": "M4 · Bare microstrip · W 185 µm",
+      "recipeId": "G001",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0,
+            "resolvedDeltaWidthM": 0
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-M5",
+      "name": "M5 · Bare microstrip · W 185 µm",
+      "recipeId": "G001",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000019999999999999998,
+            "resolvedDeltaWidthM": 0.000019999999999999998
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00019999999999999998,
+            "relativePermittivity": 4,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-M6",
+      "name": "M6 · Bare microstrip · W 185 µm",
+      "recipeId": "G001",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000018,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000014999999999999999,
+            "resolvedDeltaWidthM": 0.000014999999999999999
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 3.5,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-C1",
+      "name": "C1 · Coated microstrip · W 185 µm",
+      "recipeId": "G003",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000014999999999999999,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-C2",
+      "name": "C2 · Coated microstrip · W 185 µm",
+      "recipeId": "G003",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000029999999999999997,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-C3",
+      "name": "C3 · Coated microstrip · W 185 µm",
+      "recipeId": "G003",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00019999999999999998,
+            "relativePermittivity": 4,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000014999999999999999,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-E1",
+      "name": "E1 · Embedded microstrip · W 185 µm",
+      "recipeId": "G005",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "A1"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-E2",
+      "name": "E2 · Embedded microstrip · W 150 µm",
+      "recipeId": "G005",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.00015,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000019999999999999998,
+            "resolvedDeltaWidthM": 0.000019999999999999998
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00019999999999999998,
+            "relativePermittivity": 3.6,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "A1"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-S1",
+      "name": "S1 · Stripline · W 185 µm",
+      "recipeId": "G013",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": true,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "A1"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-S2",
+      "name": "S2 · Stripline · W 80 µm",
+      "recipeId": "G013",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.00007999999999999999,
+          "thicknessM": 0.000018,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000014999999999999999,
+            "resolvedDeltaWidthM": 0.000014999999999999999
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": true,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "A1"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-S3",
+      "name": "S3 · Stripline · W 150 µm",
+      "recipeId": "G013",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.00015,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000019999999999999998,
+            "resolvedDeltaWidthM": 0.000019999999999999998
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": true,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00019999999999999998,
+            "relativePermittivity": 3.6,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "A1"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-D1",
+      "name": "D1 · Bare microstrip pair · W 185 / S 160 µm",
+      "recipeId": "G017",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00015999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-D2",
+      "name": "D2 · Bare microstrip pair · W 185 / S 80 µm",
+      "recipeId": "G017",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00007999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-D3",
+      "name": "D3 · Bare microstrip pair · W 185 / S 300 µm",
+      "recipeId": "G017",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.0003,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-P1",
+      "name": "P1 · Coated microstrip pair · W 185 / S 160 µm",
+      "recipeId": "G019",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00015999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000014999999999999999,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-P2",
+      "name": "P2 · Coated microstrip pair · W 185 / S 80 µm",
+      "recipeId": "G019",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00007999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000014999999999999999,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-P3",
+      "name": "P3 · Coated microstrip pair · W 185 / S 300 µm",
+      "recipeId": "G019",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.0003,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000014999999999999999,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-T1",
+      "name": "T1 · Stripline pair · W 185 / S 160 µm",
+      "recipeId": "G029",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00015999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": true,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "A1"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-T2",
+      "name": "T2 · Stripline pair · W 80 / S 120 µm",
+      "recipeId": "G029",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.00007999999999999999,
+          "thicknessM": 0.000018,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000014999999999999999,
+            "resolvedDeltaWidthM": 0.000014999999999999999
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.00007999999999999999,
+          "thicknessM": 0.000018,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000014999999999999999,
+            "resolvedDeltaWidthM": 0.000014999999999999999
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00011999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": true,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "A1"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-T3",
+      "name": "T3 · Stripline pair · W 120 / S 75 µm",
+      "recipeId": "G029",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.00011999999999999999,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000019999999999999998,
+            "resolvedDeltaWidthM": 0.000019999999999999998
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.00011999999999999999,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000019999999999999998,
+            "resolvedDeltaWidthM": 0.000019999999999999998
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.000075,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": true,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00011999999999999999,
+            "relativePermittivity": 4,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00011999999999999999,
+            "relativePermittivity": 4,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "A1"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-G002",
+      "name": "G002 · Bare microstrip · W 185 µm",
+      "recipeId": "G002",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          },
+          {
+            "id": "B2",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 3.9,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-G004",
+      "name": "G004 · Coated microstrip · W 185 µm",
+      "recipeId": "G004",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          },
+          {
+            "id": "B2",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 3.9,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000014999999999999999,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-G004R",
+      "name": "G004R · Coated microstrip · W 185 µm",
+      "recipeId": "G004",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 3.9,
+            "type": "custom"
+          },
+          {
+            "id": "B2",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000014999999999999999,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-G004W",
+      "name": "G004W · Coated microstrip · W 370 µm",
+      "recipeId": "G004",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.00037,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          },
+          {
+            "id": "B2",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 3.9,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000014999999999999999,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-G018",
+      "name": "G018 · Bare microstrip pair · W 185 / S 160 µm",
+      "recipeId": "G018",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00015999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          },
+          {
+            "id": "B2",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 3.9,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-G020",
+      "name": "G020 · Coated microstrip pair · W 185 / S 160 µm",
+      "recipeId": "G020",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00015999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          },
+          {
+            "id": "B2",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 3.9,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000014999999999999999,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-G020R",
+      "name": "G020R · Coated microstrip pair · W 185 / S 160 µm",
+      "recipeId": "G020",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00015999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 3.9,
+            "type": "custom"
+          },
+          {
+            "id": "B2",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000014999999999999999,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-G020S",
+      "name": "G020S · Coated microstrip pair · W 185 / S 120 µm",
+      "recipeId": "G020",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00011999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          },
+          {
+            "id": "B2",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 3.9,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000014999999999999999,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-G020W",
+      "name": "G020W · Coated microstrip pair · W 370 / S 120 µm",
+      "recipeId": "G020",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.00037,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.00037,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00011999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          },
+          {
+            "id": "B2",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 3.9,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000014999999999999999,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-IV1",
+      "name": "IV1 · Inverted embedded · W 185 µm",
+      "recipeId": "G009",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": false,
+        "upperPlane": true,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "B1"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-ED1",
+      "name": "ED1 · Embedded microstrip pair · W 185 / S 160 µm",
+      "recipeId": "G021",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00015999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "A1"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-IV2",
+      "name": "IV2 · Inverted embedded pair · W 185 / S 160 µm",
+      "recipeId": "G025",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00015999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": false,
+        "upperPlane": true,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "B1"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-BS1",
+      "name": "BS1 · Broadside stripline · W 185 µm",
+      "recipeId": "G033",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-above-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": true,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "A1"
+      },
+      "between": [
+        {
+          "id": "I1",
+          "thicknessM": 0.00011999999999999999,
+          "relativePermittivity": 4.1,
+          "type": "custom"
+        }
+      ],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-BS2",
+      "name": "BS2 · Broadside stripline · W 185 µm",
+      "recipeId": "G033",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-above-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0.00009999999999999999,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": true,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "A1"
+      },
+      "between": [
+        {
+          "id": "I1",
+          "thicknessM": 0.00011999999999999999,
+          "relativePermittivity": 4.1,
+          "type": "custom"
+        }
+      ],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-BC1",
+      "name": "BC1 · Broadside over core · W 185 µm",
+      "recipeId": "G034",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-above-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": true,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "A1"
+      },
+      "between": [
+        {
+          "id": "I1",
+          "thicknessM": 0.00011999999999999999,
+          "relativePermittivity": 4.1,
+          "type": "core"
+        }
+      ],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-BC2",
+      "name": "BC2 · Broadside over core · W 185 µm",
+      "recipeId": "G034",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-above-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0.00009999999999999999,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": true,
+        "coplanarGrounds": false,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "A1"
+      },
+      "between": [
+        {
+          "id": "I1",
+          "thicknessM": 0.00011999999999999999,
+          "relativePermittivity": 4.1,
+          "type": "core"
+        }
+      ],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.0004,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-CP1",
+      "name": "CP1 · Bare microstrip · W 185 µm",
+      "recipeId": "G035",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": true,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.00039999999999999996,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-CP2",
+      "name": "CP2 · Bare microstrip · W 185 µm",
+      "recipeId": "G035",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0,
+            "resolvedDeltaWidthM": 0
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": true,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.00039999999999999996,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-CP3",
+      "name": "CP3 · Bare microstrip · W 185 µm",
+      "recipeId": "G035",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": true,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.000075,
+      "clearanceRightM": 0.000075,
+      "clearancesLinked": true,
+      "groundWidthM": 0.00039999999999999996,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-UF1",
+      "name": "UF1 · Bare microstrip · W 185 µm",
+      "recipeId": "G067",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": false,
+        "upperPlane": false,
+        "coplanarGrounds": true,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.00039999999999999996,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-UF2",
+      "name": "UF2 · Bare microstrip · W 185 µm",
+      "recipeId": "G067",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0,
+            "resolvedDeltaWidthM": 0
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": false,
+        "upperPlane": false,
+        "coplanarGrounds": true,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.00039999999999999996,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-UF3",
+      "name": "UF3 · Bare microstrip · W 185 µm",
+      "recipeId": "G067",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": false,
+        "upperPlane": false,
+        "coplanarGrounds": true,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.000075,
+      "clearanceRightM": 0.000075,
+      "clearancesLinked": true,
+      "groundWidthM": 0.00039999999999999996,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-BP1",
+      "name": "BP1 · Bare microstrip pair · W 185 / S 160 µm",
+      "recipeId": "G051",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00015999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": true,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.00039999999999999996,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-BP2",
+      "name": "BP2 · Bare microstrip pair · W 185 / S 160 µm",
+      "recipeId": "G051",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0,
+            "resolvedDeltaWidthM": 0
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0,
+            "resolvedDeltaWidthM": 0
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00015999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": true,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.00039999999999999996,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-FP1",
+      "name": "FP1 · Bare microstrip pair · W 185 / S 160 µm",
+      "recipeId": "G075",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00015999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": false,
+        "upperPlane": false,
+        "coplanarGrounds": true,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.00039999999999999996,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-FP2",
+      "name": "FP2 · Bare microstrip pair · W 185 / S 160 µm",
+      "recipeId": "G075",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0,
+            "resolvedDeltaWidthM": 0
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0,
+            "resolvedDeltaWidthM": 0
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00015999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": false,
+        "upperPlane": false,
+        "coplanarGrounds": true,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.00039999999999999996,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-CC1",
+      "name": "CC1 · Coated microstrip · W 185 µm",
+      "recipeId": "G037",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": true,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000014999999999999999,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.00039999999999999996,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-CC2",
+      "name": "CC2 · Coated microstrip · W 185 µm",
+      "recipeId": "G037",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0,
+            "resolvedDeltaWidthM": 0
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": true,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000014999999999999999,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.00039999999999999996,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-CD1",
+      "name": "CD1 · Coated microstrip pair · W 185 / S 160 µm",
+      "recipeId": "G053",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00015999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": true,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000014999999999999999,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.00039999999999999996,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-CD2",
+      "name": "CD2 · Coated microstrip pair · W 185 / S 160 µm",
+      "recipeId": "G053",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0,
+            "resolvedDeltaWidthM": 0
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0,
+            "resolvedDeltaWidthM": 0
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00015999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": false,
+        "coplanarGrounds": true,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "air-except-mask-and-copper"
+      },
+      "between": [],
+      "coating": {
+        "model": "uniform-conformal-v1",
+        "thicknessM": 0.000014999999999999999,
+        "relativePermittivity": 3.3
+      },
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.00039999999999999996,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-CS1",
+      "name": "CS1 · Stripline · W 185 µm",
+      "recipeId": "G047",
+      "preset": "project-recipe",
+      "signalMode": "single",
+      "traces": [
+        {
+          "net": "SIGNAL",
+          "id": "SIGNAL",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00016,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": true,
+        "coplanarGrounds": true,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "A1"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.00039999999999999996,
+      "displayLengthUnit": "um",
+      "targetOhm": 50,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    },
+    {
+      "id": "sierra-CS2",
+      "name": "CS2 · Stripline pair · W 185 / S 160 µm",
+      "recipeId": "G063",
+      "preset": "project-recipe",
+      "signalMode": "differential",
+      "traces": [
+        {
+          "net": "P",
+          "id": "P",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        },
+        {
+          "net": "N",
+          "id": "N",
+          "widthBaseM": 0.000185,
+          "thicknessM": 0.000035,
+          "faceOrientation": "base-below-top",
+          "taper": {
+            "mode": "custom",
+            "basis": "assume-finished-thickness-as-starting",
+            "estimateModel": "sierra-guideline-linear-v1",
+            "startingCopperThicknessM": null,
+            "customDeltaWidthM": 0.000025399999999999997,
+            "resolvedDeltaWidthM": 0.000025399999999999997
+          }
+        }
+      ],
+      "tracesLinked": true,
+      "pairGapAtBaseM": 0.00015999999999999999,
+      "lateralOffsetM": 0,
+      "references": {
+        "lowerPlane": true,
+        "upperPlane": true,
+        "coplanarGrounds": true,
+        "referenceNet": "GND"
+      },
+      "dielectrics": {
+        "above": [
+          {
+            "id": "A1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "below": [
+          {
+            "id": "B1",
+            "thicknessM": 0.00009999999999999999,
+            "relativePermittivity": 4.1,
+            "type": "custom"
+          }
+        ],
+        "listOrder": "from-relevant-trace-face-outward",
+        "traceBandFill": "A1"
+      },
+      "between": [],
+      "coating": null,
+      "clearanceLeftM": 0.00015,
+      "clearanceRightM": 0.00015,
+      "clearancesLinked": true,
+      "groundWidthM": 0.00039999999999999996,
+      "displayLengthUnit": "um",
+      "targetOhm": 100,
+      "allowedPercent": 10,
+      "routingGridM": 0.000005,
+      "synthesis": {
+        "parameter": "width",
+        "minimumM": 0.00005,
+        "maximumM": 0.0006
+      },
+      "sweep": {
+        "parameter": "width",
+        "minimumM": 0.0001,
+        "maximumM": 0.0005,
+        "count": 9
+      },
+      "tolerances": {
+        "method": "one-at-a-time",
+        "variables": []
+      }
+    }
+  ]
+}

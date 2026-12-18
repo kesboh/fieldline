@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; worker-src blob:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Fieldline · PCB Trace Impedance Calculator</title>
+<link rel="icon" type="image/svg+xml" href="fieldline.svg">
+<style>/* STYLES */</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand"><img class="brand-mark" src="fieldline.svg" alt=""><span class="wordmark">Field<span>line</span></span></div>
+    <div class="top-divider"></div>
+    <button class="project" data-action="cases" title="Manage saved cases"><span data-icon="folder"></span><strong id="case"></strong><span class="format-tag" id="recipe"></span><span data-icon="down"></span></button>
+    <div class="top-actions">
+      <button class="button secondary" data-action="help" title="Help"><span data-icon="help"></span><span>Help</span></button>
+      <button class="button secondary" data-action="new" title="New case"><span data-icon="plus"></span><span>New case</span></button>
+      <button class="button secondary" data-action="open" title="Open a JSON case or collection"><span data-icon="folder"></span><span>Open</span></button>
+      <button class="button secondary" data-action="save" title="Save a local copy"><span data-icon="save"></span><span>Save case</span><kbd>Ctrl S</kbd></button>
+      <button class="button secondary" data-action="export" title="Export"><span data-icon="download"></span><span>Export</span></button>
+    </div>
+  </header>
+  <main class="workspace">
+    <aside class="panel layer-panel">
+      <div class="panel-heading"><div><span data-icon="layers"></span><h1>Geometry</h1></div><div><button class="icon" data-action="undo" title="Undo (Ctrl Z)">↶</button><button class="icon" data-action="redo" title="Redo (Ctrl Y)">↷</button><select id="unit" aria-label="Length unit"><option value="um">µm</option><option>mm</option><option>mil</option><option>cm</option></select></div></div>
+      <div id="editor" class="scroll"></div>
+    </aside>
+    <div class="stage">
+      <section class="view">
+        <div class="tools">
+          <h2><span data-icon="section"></span>Cross-section</h2>
+          <div class="segmented"><button data-action="potential" aria-pressed="false" title="Equipotential contours">Potential</button><button data-action="dimensions" aria-pressed="true" title="Show dimensions">Dimensions</button></div>
+        </div>
+        <div id="section" aria-label="Trace cross-section" role="img"></div>
+        <div id="legend"></div>
+      </section>
+      <section class="analysis">
+        <nav><button data-tab="properties" aria-selected="true">Results</button><button data-tab="sweep" aria-selected="false">Sweep</button><button data-tab="tolerances">Process variation</button><button data-tab="compare">Compare</button><button class="icon" data-action="settings" title="Analysis settings"><span data-icon="sliders"></span></button></nav>
+        <div id="batchHead"></div>
+        <div id="batch"></div>
+      </section>
+    </div>
+    <aside class="panel inspector">
+      <div class="panel-heading"><div><span data-icon="scan"></span><h2>Design target</h2></div><button class="icon" data-action="copy" title="Copy results"><span data-icon="copy"></span></button></div>
+      <div class="scroll">
+        <section class="group readout"><div id="quantity"></div><div id="ohms" aria-live="polite">—</div><div id="difference"></div></section>
+        <section class="group target">
+          <div class="pairInputs">
+            <label>Target<span class="field"><input id="target" inputmode="decimal" aria-label="Target impedance"><small>Ω</small></span></label>
+            <label>Allowed ±<span class="field"><input id="percent" inputmode="decimal" aria-label="Allowed deviation"><small>%</small></span></label>
+          </div>
+          <div id="rangeNote"></div>
+          <div id="unknown" class="segmented"><button id="byWidth">Trace width</button><button id="byGap">Pair gap</button></div>
+          <div class="row gridline"><label>Routing grid<span class="field"><input inputmode="decimal" id="step"><small>µm</small></span></label><button id="bounds" class="mini">Limits</button></div>
+          <div id="limits" class="pairInputs" hidden>
+            <label>Minimum<span class="field"><input inputmode="decimal" id="lo"><small>µm</small></span></label>
+            <label>Maximum<span class="field"><input inputmode="decimal" id="hi"><small>µm</small></span></label>
+          </div>
+          <button class="button primary" id="find" disabled></button>
+          <div id="trial" aria-live="polite" hidden></div>
+        </section>
+        <div id="metrics"></div>
+      </div>
+    </aside>
+  </main>
+  <footer class="statusbar"><div><i></i><span id="status" role="status"></span><button id="cancel" hidden data-action="cancel">Cancel</button></div><div><span id="model">Lossless quasi-TEM</span><span data-icon="shield"></span>Local calculation</div></footer>
+</div>
+<input id="file" type="file" accept=".json,application/json" hidden>
+<dialog><header><h2></h2><button class="icon" data-action="close" title="Close"><span data-icon="close"></span></button></header><div id="body"></div><div id="notice" role="alert"></div></dialog>
+<!-- NOTICES -->
+<script type="module">/* SCRIPT */</script>
+</body></html>

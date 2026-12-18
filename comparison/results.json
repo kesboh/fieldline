@@ -1,0 +1,4219 @@
+{
+  "cases": [
+    {
+      "id": "M1",
+      "recipe": "G001",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 49.5569655,
+          "sierra": 49.73128,
+          "delta": -0.1743145,
+          "percent": -0.3505129
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.756826,
+          "sierra": 5.740176,
+          "delta": 0.01665,
+          "percent": 0.2900606
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 285.2908266,
+          "sierra": 285.466,
+          "delta": -0.1751734,
+          "percent": -0.061364
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 116.1658293,
+          "sierra": 115.424,
+          "delta": 0.7418293,
+          "percent": 0.6426993
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 2.9785686,
+          "sierra": 2.96136,
+          "delta": 0.0172086,
+          "percent": 0.5811054
+        }
+      ]
+    },
+    {
+      "id": "M2",
+      "recipe": "G001",
+      "inputs": [
+        100,
+        25.4,
+        35,
+        100,
+        4.1
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 67.0382504,
+          "sierra": 67.26349,
+          "delta": -0.2252396,
+          "percent": -0.3348617
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.5735805,
+          "sierra": 5.558885,
+          "delta": 0.0146955,
+          "percent": 0.2643604
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 373.6430845,
+          "sierra": 373.91,
+          "delta": -0.2669155,
+          "percent": -0.071385
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 83.1403037,
+          "sierra": 82.643,
+          "delta": 0.4973037,
+          "percent": 0.6017493
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 2.7919649,
+          "sierra": 2.77726,
+          "delta": 0.0147049,
+          "percent": 0.5294767
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "recipe": "G001",
+      "inputs": [
+        300,
+        25.4,
+        35,
+        100,
+        4.1
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 37.0561032,
+          "sierra": 37.17701,
+          "delta": -0.1209068,
+          "percent": -0.3252193
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.9177188,
+          "sierra": 5.90137,
+          "delta": 0.0163488,
+          "percent": 0.2770347
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 219.2876001,
+          "sierra": 219.395,
+          "delta": -0.1073999,
+          "percent": -0.0489528
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 159.6961994,
+          "sierra": 158.737,
+          "delta": 0.9591994,
+          "percent": 0.6042696
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 3.1473864,
+          "sierra": 3.13002,
+          "delta": 0.0173664,
+          "percent": 0.5548328
+        }
+      ]
+    },
+    {
+      "id": "M4",
+      "recipe": "G001",
+      "inputs": [
+        185,
+        0,
+        35,
+        100,
+        4.1
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 48.7246582,
+          "sierra": 48.88821,
+          "delta": -0.1635518,
+          "percent": -0.3345424
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.7274568,
+          "sierra": 5.71119,
+          "delta": 0.0162668,
+          "percent": 0.2848238
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 279.0683765,
+          "sierra": 279.21,
+          "delta": -0.1416235,
+          "percent": -0.0507229
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 117.5473987,
+          "sierra": 116.821,
+          "delta": 0.7263987,
+          "percent": 0.6218049
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 2.9482551,
+          "sierra": 2.93153,
+          "delta": 0.0167251,
+          "percent": 0.5705237
+        }
+      ]
+    },
+    {
+      "id": "M5",
+      "recipe": "G001",
+      "inputs": [
+        185,
+        20,
+        35,
+        200,
+        4
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 72.1387115,
+          "sierra": 72.43851,
+          "delta": -0.2997985,
+          "percent": -0.4138662
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.5585468,
+          "sierra": 5.541605,
+          "delta": 0.0169418,
+          "percent": 0.3057201
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 400.9864039,
+          "sierra": 401.426,
+          "delta": -0.4395961,
+          "percent": -0.1095086
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 77.0535914,
+          "sierra": 76.501,
+          "delta": 0.5525914,
+          "percent": 0.7223322
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 2.7769236,
+          "sierra": 2.76002,
+          "delta": 0.0169036,
+          "percent": 0.6124465
+        }
+      ]
+    },
+    {
+      "id": "M6",
+      "recipe": "G001",
+      "inputs": [
+        185,
+        15,
+        18,
+        100,
+        3.5
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 54.2806639,
+          "sierra": 54.46898,
+          "delta": -0.1883161,
+          "percent": -0.3457309
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.422452,
+          "sierra": 5.407935,
+          "delta": 0.014517,
+          "percent": 0.2684388
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 294.3342943,
+          "sierra": 294.565,
+          "delta": -0.2307057,
+          "percent": -0.0783208
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 99.8965674,
+          "sierra": 99.285,
+          "delta": 0.6115674,
+          "percent": 0.6159716
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 2.6426086,
+          "sierra": 2.62848,
+          "delta": 0.0141286,
+          "percent": 0.5375184
+        }
+      ]
+    },
+    {
+      "id": "C1",
+      "recipe": "G003",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        null,
+        15
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 47.9835883,
+          "sierra": 47.96977,
+          "delta": 0.0138183,
+          "percent": 0.0288062
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.9501893,
+          "sierra": 5.950962,
+          "delta": -0.0007727,
+          "percent": -0.0129837
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 285.5114358,
+          "sierra": 285.466,
+          "delta": 0.0454358,
+          "percent": 0.0159163
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 124.0046767,
+          "sierra": 124.056,
+          "delta": -0.0513233,
+          "percent": -0.0413711
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 3.1820205,
+          "sierra": 3.18285,
+          "delta": -0.0008295,
+          "percent": -0.0260604
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "recipe": "G003",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        null,
+        30
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 47.0632083,
+          "sierra": 47.0837,
+          "delta": -0.0204917,
+          "percent": -0.0435218
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 6.0635157,
+          "sierra": 6.062953,
+          "delta": 0.0005627,
+          "percent": 0.0092812
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 285.3685033,
+          "sierra": 285.466,
+          "delta": -0.0974967,
+          "percent": -0.0341535
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 128.8377043,
+          "sierra": 128.77,
+          "delta": 0.0677043,
+          "percent": 0.0525777
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 3.3043833,
+          "sierra": 3.30377,
+          "delta": 0.0006133,
+          "percent": 0.0185642
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "recipe": "G003",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        200,
+        4,
+        null,
+        null,
+        null,
+        15
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 70.2539494,
+          "sierra": 70.23309,
+          "delta": 0.0208594,
+          "percent": 0.0297003
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.7358014,
+          "sierra": 5.73647,
+          "delta": -0.0006686,
+          "percent": -0.0116544
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 402.9627049,
+          "sierra": 402.89,
+          "delta": 0.0727049,
+          "percent": 0.0180458
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 81.6438292,
+          "sierra": 81.678,
+          "delta": -0.0341708,
+          "percent": -0.0418359
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 2.9568523,
+          "sierra": 2.95754,
+          "delta": -0.0006877,
+          "percent": -0.023254
+        }
+      ]
+    },
+    {
+      "id": "E1",
+      "recipe": "G005",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        100,
+        4.1
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 43.9140855,
+          "sierra": 43.94997,
+          "delta": -0.0358845,
+          "percent": -0.0816485
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 6.4965596,
+          "sierra": 6.495256,
+          "delta": 0.0013036,
+          "percent": 0.0200698
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 285.2904732,
+          "sierra": 285.466,
+          "delta": -0.1755268,
+          "percent": -0.0614878
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 147.9379455,
+          "sierra": 147.788,
+          "delta": 0.1499455,
+          "percent": 0.1014599
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 3.793222,
+          "sierra": 3.7917,
+          "delta": 0.001522,
+          "percent": 0.0401398
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "recipe": "G005",
+      "inputs": [
+        150,
+        20,
+        35,
+        100,
+        4.1,
+        200,
+        3.6
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 48.2644444,
+          "sierra": 48.31597,
+          "delta": -0.0515256,
+          "percent": -0.1066429
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 6.5029606,
+          "sierra": 6.499068,
+          "delta": 0.0038926,
+          "percent": 0.0598945
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 313.8617799,
+          "sierra": 314.009,
+          "delta": -0.1472201,
+          "percent": -0.046884
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 134.7360497,
+          "sierra": 134.512,
+          "delta": 0.2240497,
+          "percent": 0.1665648
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 3.8007005,
+          "sierra": 3.79615,
+          "delta": 0.0045505,
+          "percent": 0.1198717
+        }
+      ]
+    },
+    {
+      "id": "S1",
+      "recipe": "G013",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        100,
+        4.1
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 30.8919861,
+          "sierra": 30.91333,
+          "delta": -0.0213439,
+          "percent": -0.0690445
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 6.7541581,
+          "sierra": 6.754158,
+          "delta": 1e-7,
+          "percent": 0.0000022
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 208.6493593,
+          "sierra": 208.793,
+          "delta": -0.1436407,
+          "percent": -0.0687957
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 218.6378738,
+          "sierra": 218.487,
+          "delta": 0.1508738,
+          "percent": 0.0690539
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 4.1,
+          "sierra": 4.1,
+          "delta": 0,
+          "percent": 0
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "recipe": "G013",
+      "inputs": [
+        80,
+        15,
+        18,
+        100,
+        4.1,
+        100,
+        4.1
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 50.3757068,
+          "sierra": 50.43473,
+          "delta": -0.0590232,
+          "percent": -0.117029
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 6.7541581,
+          "sierra": 6.754158,
+          "delta": 1e-7,
+          "percent": 0.0000022
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 340.2454903,
+          "sierra": 340.644,
+          "delta": -0.3985097,
+          "percent": -0.1169872
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 134.0757001,
+          "sierra": 133.919,
+          "delta": 0.1567001,
+          "percent": 0.1170111
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 4.1,
+          "sierra": 4.1,
+          "delta": 0,
+          "percent": 0
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "recipe": "G013",
+      "inputs": [
+        150,
+        20,
+        35,
+        100,
+        4.1,
+        200,
+        3.6
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 42.0592935,
+          "sierra": 42.08302,
+          "delta": -0.0237265,
+          "percent": -0.0563803
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 6.5642412,
+          "sierra": 6.562997,
+          "delta": 0.0012442,
+          "percent": 0.0189578
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 276.087347,
+          "sierra": 276.191,
+          "delta": -0.103653,
+          "percent": -0.0375295
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 156.0711237,
+          "sierra": 155.954,
+          "delta": 0.1171237,
+          "percent": 0.0751014
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 3.8726698,
+          "sierra": 3.8712,
+          "delta": 0.0014698,
+          "percent": 0.0379671
+        }
+      ]
+    },
+    {
+      "id": "D1",
+      "recipe": "G017",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        160
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 88.6753054,
+          "sierra": 89.11157,
+          "delta": -0.4362646,
+          "percent": -0.4895712
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 10.0433994,
+          "sierra": 10.01397,
+          "delta": 0.0294294,
+          "percent": 0.2938829
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 44.3376527,
+          "sierra": 44.55579,
+          "delta": -0.2181373,
+          "percent": -0.4895824
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 54.2379991,
+          "sierra": 54.47245,
+          "delta": -0.2344509,
+          "percent": -0.4304028
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 5.9748978,
+          "sierra": 5.951305,
+          "delta": 0.0235928,
+          "percent": 0.3964313
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 5.474283,
+          "sierra": 5.450979,
+          "delta": 0.023304,
+          "percent": 0.4275194
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 3.2085024,
+          "sierra": 3.18321,
+          "delta": 0.0252924,
+          "percent": 0.7945575
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 2.6933692,
+          "sierra": 2.67049,
+          "delta": 0.0228792,
+          "percent": 0.856743
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 283.3916807,
+          "sierra": 283.527,
+          "delta": -0.1353193,
+          "percent": -0.0477271
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 40.6748225,
+          "sierra": 40.655,
+          "delta": 0.0198225,
+          "percent": 0.0487579
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 110.1607348,
+          "sierra": 109.253,
+          "delta": 0.9077348,
+          "percent": 0.8308558
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 6.6536516,
+          "sierra": 6.544,
+          "delta": 0.1096516,
+          "percent": 1.6756057
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "recipe": "G017",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        80
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 79.2092811,
+          "sierra": 79.57997,
+          "delta": -0.3706889,
+          "percent": -0.4658068
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "recipe": "G017",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        300
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 94.3397136,
+          "sierra": 94.85605,
+          "delta": -0.5163364,
+          "percent": -0.5443368
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 4.7112102,
+          "sierra": 4.69962,
+          "delta": 0.0115902,
+          "percent": 0.2466209
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 47.1698568,
+          "sierra": 47.42802,
+          "delta": -0.2581632,
+          "percent": -0.5443263
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 51.8341434,
+          "sierra": 52.10573,
+          "delta": -0.2715866,
+          "percent": -0.5212221
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 5.9002332,
+          "sierra": 5.871991,
+          "delta": 0.0282422,
+          "percent": 0.4809642
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 5.5975441,
+          "sierra": 5.570391,
+          "delta": 0.0271531,
+          "percent": 0.4874537
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 3.1288141,
+          "sierra": 3.09893,
+          "delta": 0.0298841,
+          "percent": 0.9643351
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 2.8160246,
+          "sierra": 2.78877,
+          "delta": 0.0272546,
+          "percent": 0.9772995
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 284.9344425,
+          "sierra": 285.079,
+          "delta": -0.1445575,
+          "percent": -0.0507079
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 20.89909,
+          "sierra": 20.886,
+          "delta": 0.01309,
+          "percent": 0.0626735
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 113.8290861,
+          "sierra": 112.694,
+          "delta": 1.1350861,
+          "percent": 1.0072286
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 2.4193669,
+          "sierra": 2.378,
+          "delta": 0.0413669,
+          "percent": 1.7395677
+        }
+      ]
+    },
+    {
+      "id": "P1",
+      "recipe": "G019",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        160,
+        15
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 85.1639965,
+          "sierra": 85.17577,
+          "delta": -0.0117735,
+          "percent": -0.0138226
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 10.7279818,
+          "sierra": 10.73936,
+          "delta": -0.0113782,
+          "percent": -0.1059483
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 42.5819982,
+          "sierra": 42.58788,
+          "delta": -0.0058818,
+          "percent": -0.0138109
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 52.8163116,
+          "sierra": 52.83578,
+          "delta": -0.0194684,
+          "percent": -0.0368471
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 6.1391211,
+          "sierra": 6.135656,
+          "delta": 0.0034651,
+          "percent": 0.0564745
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 5.7044628,
+          "sierra": 5.702858,
+          "delta": 0.0016048,
+          "percent": 0.0281394
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 3.3873011,
+          "sierra": 3.38348,
+          "delta": 0.0038211,
+          "percent": 0.1129341
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 2.9246298,
+          "sierra": 2.92298,
+          "delta": 0.0016498,
+          "percent": 0.0564429
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 283.5765772,
+          "sierra": 283.527,
+          "delta": 0.0495772,
+          "percent": 0.0174859
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 40.6691544,
+          "sierra": 40.655,
+          "delta": 0.0141544,
+          "percent": 0.0348159
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 116.2353238,
+          "sierra": 116.127,
+          "delta": 0.1083238,
+          "percent": 0.0932805
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 8.8644313,
+          "sierra": 8.891,
+          "delta": -0.0265687,
+          "percent": -0.2988265
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "recipe": "G019",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        80,
+        15
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 74.9944961,
+          "sierra": 74.98149,
+          "delta": 0.0130061,
+          "percent": 0.0173457
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 20.0426447,
+          "sierra": 20.06207,
+          "delta": -0.0194253,
+          "percent": -0.096826
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 37.497248,
+          "sierra": 37.49074,
+          "delta": 0.006508,
+          "percent": 0.017359
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 56.2958693,
+          "sierra": 56.30889,
+          "delta": -0.0130207,
+          "percent": -0.0231237
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 6.1483569,
+          "sierra": 6.14588,
+          "delta": 0.0024769,
+          "percent": 0.0403018
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 5.6363882,
+          "sierra": 5.636267,
+          "delta": 0.0001212,
+          "percent": 0.0021498
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 3.3975006,
+          "sierra": 3.39476,
+          "delta": 0.0027406,
+          "percent": 0.0807309
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 2.8552438,
+          "sierra": 2.85512,
+          "delta": 0.0001238,
+          "percent": 0.0043356
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 278.7380708,
+          "sierra": 278.688,
+          "delta": 0.0500708,
+          "percent": 0.0179666
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 67.3890256,
+          "sierra": 67.38,
+          "delta": 0.0090256,
+          "percent": 0.0133951
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 109.2150628,
+          "sierra": 109.146,
+          "delta": 0.0690628,
+          "percent": 0.0632756
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 20.5498263,
+          "sierra": 20.596,
+          "delta": -0.0461737,
+          "percent": -0.2241875
+        }
+      ]
+    },
+    {
+      "id": "P3",
+      "recipe": "G019",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        300,
+        15
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 91.1397679,
+          "sierra": 91.18854,
+          "delta": -0.0487721,
+          "percent": -0.0534849
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 4.9123237,
+          "sierra": 4.91282,
+          "delta": -0.0004963,
+          "percent": -0.0101028
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 45.569884,
+          "sierra": 45.59427,
+          "delta": -0.024386,
+          "percent": -0.0534849
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 50.2782548,
+          "sierra": 50.30566,
+          "delta": -0.0274052,
+          "percent": -0.0544774
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 6.0867756,
+          "sierra": 6.082106,
+          "delta": 0.0046696,
+          "percent": 0.0767762
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 5.7978839,
+          "sierra": 5.794427,
+          "delta": 0.0034569,
+          "percent": 0.0596592
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 3.3297834,
+          "sierra": 3.32468,
+          "delta": 0.0051034,
+          "percent": 0.1535018
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 3.0212067,
+          "sierra": 3.0176,
+          "delta": 0.0036067,
+          "percent": 0.1195215
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 285.1206759,
+          "sierra": 285.079,
+          "delta": 0.0416759,
+          "percent": 0.0146191
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 20.911779,
+          "sierra": 20.886,
+          "delta": 0.025779,
+          "percent": 0.1234272
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 121.0617918,
+          "sierra": 120.903,
+          "delta": 0.1587918,
+          "percent": 0.1313382
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 3.0844066,
+          "sierra": 3.092,
+          "delta": -0.0075934,
+          "percent": -0.245582
+        }
+      ]
+    },
+    {
+      "id": "T1",
+      "recipe": "G029",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        100,
+        4.1,
+        160
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 59.42733,
+          "sierra": 59.46725,
+          "delta": -0.03992,
+          "percent": -0.0671294
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 3.6850031,
+          "sierra": 3.68082,
+          "delta": 0.0041831,
+          "percent": 0.1136452
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 29.713665,
+          "sierra": 29.73363,
+          "delta": -0.019965,
+          "percent": -0.0671462
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 31.9873493,
+          "sierra": 32.00616,
+          "delta": -0.0188107,
+          "percent": -0.0587722
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 6.7541581,
+          "sierra": 6.754159,
+          "delta": -9e-7,
+          "percent": -0.0000126
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 6.7541581,
+          "sierra": 6.754159,
+          "delta": -9e-7,
+          "percent": -0.0000126
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 4.1,
+          "sierra": 4.1,
+          "delta": 0,
+          "percent": 0
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 4.1,
+          "sierra": 4.1,
+          "delta": 0,
+          "percent": 0
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 208.3692042,
+          "sierra": 208.5,
+          "delta": -0.1307958,
+          "percent": -0.0627318
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 7.6784116,
+          "sierra": 7.675,
+          "delta": 0.0034116,
+          "percent": 0.0444506
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 211.1509175,
+          "sierra": 211.027,
+          "delta": 0.1239175,
+          "percent": 0.0587212
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 8.078615,
+          "sierra": 8.064,
+          "delta": 0.014615,
+          "percent": 0.1812378
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "recipe": "G029",
+      "inputs": [
+        80,
+        15,
+        18,
+        100,
+        4.1,
+        100,
+        4.1,
+        120
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 92.7756996,
+          "sierra": 92.87557,
+          "delta": -0.0998704,
+          "percent": -0.1075314
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 7.7280446,
+          "sierra": 7.72025,
+          "delta": 0.0077946,
+          "percent": 0.1009634
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 46.3878498,
+          "sierra": 46.43779,
+          "delta": -0.0499402,
+          "percent": -0.1075422
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 54.1580844,
+          "sierra": 54.20788,
+          "delta": -0.0497956,
+          "percent": -0.0918604
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 6.7541581,
+          "sierra": 6.754159,
+          "delta": -9e-7,
+          "percent": -0.0000126
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 6.7541581,
+          "sierra": 6.754159,
+          "delta": -9e-7,
+          "percent": -0.0000126
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 4.1,
+          "sierra": 4.1,
+          "delta": 0,
+          "percent": 0
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 4.1,
+          "sierra": 4.1,
+          "delta": 0,
+          "percent": 0
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 339.5515705,
+          "sierra": 339.888,
+          "delta": -0.3364295,
+          "percent": -0.0989825
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 26.2406969,
+          "sierra": 26.24,
+          "delta": 0.0006969,
+          "percent": 0.0026559
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 124.7119099,
+          "sierra": 124.597,
+          "delta": 0.1149099,
+          "percent": 0.0922253
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 10.4449852,
+          "sierra": 10.424,
+          "delta": 0.0209852,
+          "percent": 0.2013159
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "recipe": "G029",
+      "inputs": [
+        120,
+        20,
+        35,
+        120,
+        4,
+        120,
+        4,
+        75
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 70.1079469,
+          "sierra": 70.04344,
+          "delta": 0.0645069,
+          "percent": 0.0920956
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 18.8639288,
+          "sierra": 18.8976,
+          "delta": -0.0336712,
+          "percent": -0.1781773
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 35.0539735,
+          "sierra": 35.02172,
+          "delta": 0.0322535,
+          "percent": 0.0920956
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 51.3538916,
+          "sierra": 51.34248,
+          "delta": 0.0114116,
+          "percent": 0.0222264
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 6.6712819,
+          "sierra": 6.671282,
+          "delta": -1e-7,
+          "percent": -0.0000014
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 6.6712819,
+          "sierra": 6.671282,
+          "delta": -1e-7,
+          "percent": -0.0000014
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 4,
+          "sierra": 4,
+          "delta": 0,
+          "percent": 0
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 4,
+          "sierra": 4,
+          "delta": 0,
+          "percent": 0
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 288.2256132,
+          "sierra": 288.08,
+          "delta": 0.1456132,
+          "percent": 0.0505461
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 54.3706743,
+          "sierra": 54.44,
+          "delta": -0.0693257,
+          "percent": -0.1273432
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 129.9080109,
+          "sierra": 129.937,
+          "delta": -0.0289891,
+          "percent": -0.0223102
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 30.2032798,
+          "sierra": 30.276,
+          "delta": -0.0727202,
+          "percent": -0.2401909
+        }
+      ]
+    },
+    {
+      "id": "G002",
+      "recipe": "G002",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null
+      ],
+      "meta": {
+        "outerH": 100,
+        "outerDk": 3.9
+      },
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 72.1505743,
+          "sierra": 72.40024,
+          "delta": -0.2496657,
+          "percent": -0.3448409
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.5809058,
+          "sierra": 5.564761,
+          "delta": 0.0161448,
+          "percent": 0.2901248
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 402.6655553,
+          "sierra": 402.89,
+          "delta": -0.2244447,
+          "percent": -0.0557087
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 77.3508153,
+          "sierra": 76.861,
+          "delta": 0.4898153,
+          "percent": 0.6372742
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 2.7993086,
+          "sierra": 2.78314,
+          "delta": 0.0161686,
+          "percent": 0.5809491
+        }
+      ]
+    },
+    {
+      "id": "G004",
+      "recipe": "G004",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        null,
+        15
+      ],
+      "meta": {
+        "outerH": 100,
+        "outerDk": 3.9
+      },
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 70.0863958,
+          "sierra": 70.03504,
+          "delta": 0.0513558,
+          "percent": 0.0733287
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.7516204,
+          "sierra": 5.752692,
+          "delta": -0.0010716,
+          "percent": -0.0186286
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 403.1103406,
+          "sierra": 402.89,
+          "delta": 0.2203406,
+          "percent": 0.05469
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 82.0647187,
+          "sierra": 82.14,
+          "delta": -0.0752813,
+          "percent": -0.09165
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 2.9731843,
+          "sierra": 2.97429,
+          "delta": -0.0011057,
+          "percent": -0.0371755
+        }
+      ]
+    },
+    {
+      "id": "G004R",
+      "recipe": "G004",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        3.9,
+        null,
+        null,
+        null,
+        15
+      ],
+      "meta": {
+        "outerH": 100,
+        "outerDk": 4.1
+      },
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 70.5179827,
+          "sierra": 70.45926,
+          "delta": 0.0587227,
+          "percent": 0.0833427
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.7164191,
+          "sierra": 5.718057,
+          "delta": -0.0016379,
+          "percent": -0.028645
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 403.1103406,
+          "sierra": 402.89,
+          "delta": 0.2203406,
+          "percent": 0.05469
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 81.0632813,
+          "sierra": 81.154,
+          "delta": -0.0907187,
+          "percent": -0.1117859
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 2.9369025,
+          "sierra": 2.93859,
+          "delta": -0.0016875,
+          "percent": -0.0574267
+        }
+      ]
+    },
+    {
+      "id": "G004W",
+      "recipe": "G004",
+      "inputs": [
+        370,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        null,
+        15
+      ],
+      "meta": {
+        "outerH": 100,
+        "outerDk": 3.9
+      },
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 50.141115,
+          "sierra": 50.10779,
+          "delta": 0.033325,
+          "percent": 0.0665066
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.8737255,
+          "sierra": 5.875677,
+          "delta": -0.0019515,
+          "percent": -0.0332129
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 294.5151466,
+          "sierra": 294.417,
+          "delta": 0.0981466,
+          "percent": 0.0333359
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 117.1438952,
+          "sierra": 117.261,
+          "delta": -0.1171048,
+          "percent": -0.0998668
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 3.1007639,
+          "sierra": 3.10283,
+          "delta": -0.0020661,
+          "percent": -0.066587
+        }
+      ]
+    },
+    {
+      "id": "G018",
+      "recipe": "G018",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        160
+      ],
+      "meta": {
+        "outerH": 100,
+        "outerDk": 3.9
+      },
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 113.2538825,
+          "sierra": 113.7674,
+          "delta": -0.5135175,
+          "percent": -0.4513749
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 20.6196909,
+          "sierra": 20.61287,
+          "delta": 0.0068209,
+          "percent": 0.0330904
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 56.6269412,
+          "sierra": 56.8837,
+          "delta": -0.2567588,
+          "percent": -0.4513749
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 86.0455726,
+          "sierra": 86.42341,
+          "delta": -0.3778374,
+          "percent": -0.4371934
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 5.8024621,
+          "sierra": 5.778599,
+          "delta": 0.0238631,
+          "percent": 0.4129571
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 5.2313913,
+          "sierra": 5.207765,
+          "delta": 0.0236263,
+          "percent": 0.4536746
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 3.0259799,
+          "sierra": 3.00114,
+          "delta": 0.0248399,
+          "percent": 0.8276814
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 2.4596642,
+          "sierra": 2.4375,
+          "delta": 0.0221642,
+          "percent": 0.9093001
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 397.7569323,
+          "sierra": 397.822,
+          "delta": -0.0650677,
+          "percent": -0.016356
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 101.5192442,
+          "sierra": 101.585,
+          "delta": -0.0657558,
+          "percent": -0.0647298
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 67.4347553,
+          "sierra": 66.864,
+          "delta": 0.5707553,
+          "percent": 0.8536063
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 12.4743395,
+          "sierra": 12.344,
+          "delta": 0.1303395,
+          "percent": 1.0558934
+        }
+      ]
+    },
+    {
+      "id": "G020",
+      "recipe": "G020",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        160,
+        15
+      ],
+      "meta": {
+        "outerH": 100,
+        "outerDk": 3.9
+      },
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 108.3100773,
+          "sierra": 108.27482,
+          "delta": 0.0352573,
+          "percent": 0.0325628
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 21.7319273,
+          "sierra": 21.76025,
+          "delta": -0.0283227,
+          "percent": -0.130158
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 54.1550386,
+          "sierra": 54.13741,
+          "delta": 0.0176286,
+          "percent": 0.0325628
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 84.2284344,
+          "sierra": 84.25109,
+          "delta": -0.0226556,
+          "percent": -0.0268906
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 5.9323903,
+          "sierra": 5.927594,
+          "delta": 0.0047963,
+          "percent": 0.0809153
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 5.4729362,
+          "sierra": 5.471945,
+          "delta": 0.0009912,
+          "percent": 0.018115
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 3.163012,
+          "sierra": 3.1579,
+          "delta": 0.005112,
+          "percent": 0.1618805
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 2.6920442,
+          "sierra": 2.69107,
+          "delta": 0.0009742,
+          "percent": 0.0362007
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 398.0315117,
+          "sierra": 397.822,
+          "delta": 0.2095117,
+          "percent": 0.0526647
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 101.644438,
+          "sierra": 101.585,
+          "delta": 0.059438,
+          "percent": 0.0585106
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 70.4321572,
+          "sierra": 70.356,
+          "delta": 0.0761572,
+          "percent": 0.1082455
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 15.3141803,
+          "sierra": 15.359,
+          "delta": -0.0448197,
+          "percent": -0.291814
+        }
+      ]
+    },
+    {
+      "id": "G020R",
+      "recipe": "G020",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        3.9,
+        null,
+        null,
+        160,
+        15
+      ],
+      "meta": {
+        "outerH": 100,
+        "outerDk": 4.1
+      },
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 109.3529579,
+          "sierra": 109.29714,
+          "delta": 0.0558179,
+          "percent": 0.0510699
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 21.4688334,
+          "sierra": 21.49911,
+          "delta": -0.0302766,
+          "percent": -0.1408273
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 54.676479,
+          "sierra": 54.64857,
+          "delta": 0.027909,
+          "percent": 0.0510699
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 84.571367,
+          "sierra": 84.58188,
+          "delta": -0.010513,
+          "percent": -0.0124294
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 5.9083348,
+          "sierra": 5.904412,
+          "delta": 0.0039228,
+          "percent": 0.0664383
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 5.4207418,
+          "sierra": 5.420763,
+          "delta": -0.0000212,
+          "percent": -0.0003915
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 3.1374123,
+          "sierra": 3.13325,
+          "delta": 0.0041623,
+          "percent": 0.1328437
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 2.6409419,
+          "sierra": 2.64096,
+          "delta": -0.0000181,
+          "percent": -0.0006857
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 398.0315117,
+          "sierra": 397.822,
+          "delta": 0.2095117,
+          "percent": 0.0526647
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 101.644438,
+          "sierra": 101.585,
+          "delta": 0.059438,
+          "percent": 0.0585106
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 69.8621176,
+          "sierra": 69.807,
+          "delta": 0.0551176,
+          "percent": 0.0789572
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 14.6399988,
+          "sierra": 14.693,
+          "delta": -0.0530012,
+          "percent": -0.3607241
+        }
+      ]
+    },
+    {
+      "id": "G020S",
+      "recipe": "G020",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        120,
+        15
+      ],
+      "meta": {
+        "outerH": 100,
+        "outerDk": 3.9
+      },
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 100.5749044,
+          "sierra": 100.54019,
+          "delta": 0.0347144,
+          "percent": 0.0345278
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 26.7577296,
+          "sierra": 26.78268,
+          "delta": -0.0249504,
+          "percent": -0.0931587
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 50.2874522,
+          "sierra": 50.2701,
+          "delta": 0.0173522,
+          "percent": 0.0345179
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 87.0306618,
+          "sierra": 87.0474,
+          "delta": -0.0167382,
+          "percent": -0.0192288
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 5.9253003,
+          "sierra": 5.920999,
+          "delta": 0.0043013,
+          "percent": 0.0726451
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 5.4616023,
+          "sierra": 5.461142,
+          "delta": 0.0004603,
+          "percent": 0.0084292
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 3.1554561,
+          "sierra": 3.15088,
+          "delta": 0.0045761,
+          "percent": 0.1452319
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 2.6809058,
+          "sierra": 2.68045,
+          "delta": 0.0004558,
+          "percent": 0.0170051
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 395.1664372,
+          "sierra": 394.97,
+          "delta": 0.1964372,
+          "percent": 0.0497347
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 120.516371,
+          "sierra": 120.438,
+          "delta": 0.078371,
+          "percent": 0.0650717
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 68.0829054,
+          "sierra": 68.02,
+          "delta": 0.0629054,
+          "percent": 0.0924808
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 20.2623755,
+          "sierra": 20.308,
+          "delta": -0.0456245,
+          "percent": -0.2246625
+        }
+      ]
+    },
+    {
+      "id": "G020W",
+      "recipe": "G020",
+      "inputs": [
+        370,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        120,
+        15
+      ],
+      "meta": {
+        "outerH": 100,
+        "outerDk": 3.9
+      },
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 76.3259085,
+          "sierra": 76.28979,
+          "delta": 0.0361185,
+          "percent": 0.0473438
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 21.7860215,
+          "sierra": 21.80909,
+          "delta": -0.0230685,
+          "percent": -0.1057747
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 38.1629542,
+          "sierra": 38.14489,
+          "delta": 0.0180642,
+          "percent": 0.0473569
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 59.4230655,
+          "sierra": 59.42372,
+          "delta": -0.0006545,
+          "percent": -0.0011014
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 6.0654561,
+          "sierra": 6.063741,
+          "delta": 0.0017151,
+          "percent": 0.0282837
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 5.5552412,
+          "sierra": 5.555695,
+          "delta": -0.0004538,
+          "percent": -0.0081679
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 3.3064985,
+          "sierra": 3.30463,
+          "delta": 0.0018685,
+          "percent": 0.056541
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 2.7736218,
+          "sierra": 2.77407,
+          "delta": -0.0004482,
+          "percent": -0.0161552
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 286.2162042,
+          "sierra": 286.126,
+          "delta": 0.0902042,
+          "percent": 0.0315261
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 74.2117878,
+          "sierra": 74.204,
+          "delta": 0.0077878,
+          "percent": 0.0104952
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 102.0724192,
+          "sierra": 102.042,
+          "delta": 0.0304192,
+          "percent": 0.0298105
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 21.7469558,
+          "sierra": 21.802,
+          "delta": -0.0550442,
+          "percent": -0.2524733
+        }
+      ]
+    },
+    {
+      "id": "IV1",
+      "recipe": "G009",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        100,
+        4.1
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 44.6212586,
+          "sierra": 44.65329,
+          "delta": -0.0320314,
+          "percent": -0.0717335
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 6.4860388,
+          "sierra": 6.484758,
+          "delta": 0.0012808,
+          "percent": 0.0197503
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 289.4152129,
+          "sierra": 289.566,
+          "delta": -0.1507871,
+          "percent": -0.0520735
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 145.3575933,
+          "sierra": 145.225,
+          "delta": 0.1325933,
+          "percent": 0.091302
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 3.7809461,
+          "sierra": 3.77945,
+          "delta": 0.0014961,
+          "percent": 0.0395849
+        }
+      ]
+    },
+    {
+      "id": "ED1",
+      "recipe": "G021",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        100,
+        4.1,
+        160
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 74.7443422,
+          "sierra": 74.79171,
+          "delta": -0.0473678,
+          "percent": -0.063333
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 14.2444811,
+          "sierra": 14.24794,
+          "delta": -0.0034589,
+          "percent": -0.0242765
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 37.3721711,
+          "sierra": 37.39586,
+          "delta": -0.0236889,
+          "percent": -0.0633463
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 49.7876329,
+          "sierra": 49.8227,
+          "delta": -0.0350671,
+          "percent": -0.0703838
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 6.5088608,
+          "sierra": 6.506716,
+          "delta": 0.0021448,
+          "percent": 0.0329633
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 6.4949824,
+          "sierra": 6.494641,
+          "delta": 0.0003414,
+          "percent": 0.0052573
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 3.8076005,
+          "sierra": 3.80509,
+          "delta": 0.0025105,
+          "percent": 0.0659779
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 3.7913805,
+          "sierra": 3.79098,
+          "delta": 0.0004005,
+          "percent": 0.0105639
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 283.3961844,
+          "sierra": 283.527,
+          "delta": -0.1308156,
+          "percent": -0.0461387
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 40.6645892,
+          "sierra": 40.655,
+          "delta": 0.0095892,
+          "percent": 0.0235868
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 130.7324822,
+          "sierra": 130.597,
+          "delta": 0.1354822,
+          "percent": 0.1037407
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 21.5297333,
+          "sierra": 21.538,
+          "delta": -0.0082667,
+          "percent": -0.0383819
+        }
+      ]
+    },
+    {
+      "id": "IV2",
+      "recipe": "G025",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        100,
+        4.1,
+        160
+      ],
+      "meta": {},
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 75.589734,
+          "sierra": 75.63184,
+          "delta": -0.042106,
+          "percent": -0.0556723
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 14.5767012,
+          "sierra": 14.57984,
+          "delta": -0.0031388,
+          "percent": -0.0215284
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 37.794867,
+          "sierra": 37.81592,
+          "delta": -0.021053,
+          "percent": -0.0556723
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 50.6935607,
+          "sierra": 50.72505,
+          "delta": -0.0314893,
+          "percent": -0.0620784
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 6.5006288,
+          "sierra": 6.498459,
+          "delta": 0.0021698,
+          "percent": 0.0333889
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 6.4831273,
+          "sierra": 6.48284,
+          "delta": 0.0002873,
+          "percent": 0.0044318
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 3.7979753,
+          "sierra": 3.79544,
+          "delta": 0.0025353,
+          "percent": 0.0667986
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 3.7775525,
+          "sierra": 3.77722,
+          "delta": 0.0003325,
+          "percent": 0.0088019
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 287.2844766,
+          "sierra": 287.395,
+          "delta": -0.1105234,
+          "percent": -0.038457
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 42.2555423,
+          "sierra": 42.24,
+          "delta": 0.0155423,
+          "percent": 0.0367953
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 128.2338165,
+          "sierra": 128.111,
+          "delta": 0.1228165,
+          "percent": 0.0958673
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 21.6503905,
+          "sierra": 21.66,
+          "delta": -0.0096095,
+          "percent": -0.0443651
+        }
+      ]
+    },
+    {
+      "id": "BS1",
+      "recipe": "G033",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        100,
+        4.1
+      ],
+      "meta": {
+        "middleH": 120,
+        "middleDk": 4.1,
+        "offset": 0
+      },
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 50.7175922,
+          "sierra": 50.74611,
+          "delta": -0.0285178,
+          "percent": -0.056197
+        }
+      ]
+    },
+    {
+      "id": "BS2",
+      "recipe": "G033",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        100,
+        4.1
+      ],
+      "meta": {
+        "middleH": 120,
+        "middleDk": 4.1,
+        "offset": 100
+      },
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 54.0006198,
+          "sierra": 54.02971,
+          "delta": -0.0290902,
+          "percent": -0.053841
+        }
+      ]
+    },
+    {
+      "id": "BC1",
+      "recipe": "G034",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        100,
+        4.1
+      ],
+      "meta": {
+        "middleH": 120,
+        "middleDk": 4.1,
+        "offset": 0
+      },
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 50.2089131,
+          "sierra": 50.23906,
+          "delta": -0.0301469,
+          "percent": -0.0600069
+        }
+      ]
+    },
+    {
+      "id": "BC2",
+      "recipe": "G034",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        100,
+        4.1
+      ],
+      "meta": {
+        "middleH": 120,
+        "middleDk": 4.1,
+        "offset": 100
+      },
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 53.5268365,
+          "sierra": 53.55995,
+          "delta": -0.0331135,
+          "percent": -0.061825
+        }
+      ]
+    },
+    {
+      "id": "CP1",
+      "recipe": "G035",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null
+      ],
+      "meta": {
+        "clearance": 150,
+        "ground": 400
+      },
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 47.7479703,
+          "sierra": 47.9208,
+          "delta": -0.1728297,
+          "percent": -0.360657
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.6212959,
+          "sierra": 5.602924,
+          "delta": 0.0183719,
+          "percent": 0.3278988
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 268.4054707,
+          "sierra": 268.497,
+          "delta": -0.0915293,
+          "percent": -0.0340895
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 117.7284791,
+          "sierra": 116.92,
+          "delta": 0.8084791,
+          "percent": 0.6914806
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 2.8399736,
+          "sierra": 2.82144,
+          "delta": 0.0185336,
+          "percent": 0.6568844
+        }
+      ]
+    },
+    {
+      "id": "CP2",
+      "recipe": "G035",
+      "inputs": [
+        185,
+        0,
+        35,
+        100,
+        4.1,
+        null,
+        null
+      ],
+      "meta": {
+        "clearance": 150,
+        "ground": 400
+      },
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 46.6668776,
+          "sierra": 46.8336,
+          "delta": -0.1667224,
+          "percent": -0.3559889
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.5723219,
+          "sierra": 5.554102,
+          "delta": 0.0182199,
+          "percent": 0.3280447
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 260.0428658,
+          "sierra": 260.119,
+          "delta": -0.0761342,
+          "percent": -0.029269
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 119.406359,
+          "sierra": 118.592,
+          "delta": 0.814359,
+          "percent": 0.6866897
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 2.7907042,
+          "sierra": 2.77248,
+          "delta": 0.0182242,
+          "percent": 0.6573247
+        }
+      ]
+    },
+    {
+      "id": "CP3",
+      "recipe": "G035",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null
+      ],
+      "meta": {
+        "clearance": 75,
+        "ground": 400
+      },
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 44.0336027,
+          "sierra": 44.18615,
+          "delta": -0.1525473,
+          "percent": -0.3452378
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.4476191,
+          "sierra": 5.432154,
+          "delta": 0.0154651,
+          "percent": 0.2846955
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 239.878295,
+          "sierra": 240.026,
+          "delta": -0.147705,
+          "percent": -0.0615371
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 123.715044,
+          "sierra": 122.938,
+          "delta": 0.777044,
+          "percent": 0.6320617
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 2.6671956,
+          "sierra": 2.65207,
+          "delta": 0.0151256,
+          "percent": 0.5703335
+        }
+      ]
+    },
+    {
+      "id": "UF1",
+      "recipe": "G067",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null
+      ],
+      "meta": {
+        "clearance": 150,
+        "ground": 400
+      },
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 88.9994783,
+          "sierra": 90.66019,
+          "delta": -1.6607117,
+          "percent": -1.8317981
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 4.6013331,
+          "sierra": 4.60903,
+          "delta": -0.0076969,
+          "percent": -0.1669957
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 409.5162473,
+          "sierra": 417.856,
+          "delta": -8.3397527,
+          "percent": -1.9958437
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 51.7006752,
+          "sierra": 50.839,
+          "delta": 0.8616752,
+          "percent": 1.6949098
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 1.9028684,
+          "sierra": 1.90924,
+          "delta": -0.0063716,
+          "percent": -0.3337237
+        }
+      ]
+    },
+    {
+      "id": "UF2",
+      "recipe": "G067",
+      "inputs": [
+        185,
+        0,
+        35,
+        100,
+        4.1,
+        null,
+        null
+      ],
+      "meta": {
+        "clearance": 150,
+        "ground": 400
+      },
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 86.156123,
+          "sierra": 87.70036,
+          "delta": -1.544237,
+          "percent": -1.7608103
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 4.5595201,
+          "sierra": 4.565703,
+          "delta": -0.0061829,
+          "percent": -0.1354207
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 392.8305739,
+          "sierra": 400.414,
+          "delta": -7.5834261,
+          "percent": -1.8938963
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 52.9216024,
+          "sierra": 52.06,
+          "delta": 0.8616024,
+          "percent": 1.6550181
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 1.8684422,
+          "sierra": 1.87351,
+          "delta": -0.0050678,
+          "percent": -0.2704963
+        }
+      ]
+    },
+    {
+      "id": "UF3",
+      "recipe": "G067",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null
+      ],
+      "meta": {
+        "clearance": 75,
+        "ground": 400
+      },
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 66.9022952,
+          "sierra": 67.77152,
+          "delta": -0.8692248,
+          "percent": -1.2825813
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 4.7056619,
+          "sierra": 4.707017,
+          "delta": -0.0013551,
+          "percent": -0.028789
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 314.8195814,
+          "sierra": 319.002,
+          "delta": -4.1824186,
+          "percent": -1.3110948
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 70.3363298,
+          "sierra": 69.454,
+          "delta": 0.8823298,
+          "percent": 1.2703801
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 1.9901364,
+          "sierra": 1.99128,
+          "delta": -0.0011436,
+          "percent": -0.0574298
+        }
+      ]
+    },
+    {
+      "id": "BP1",
+      "recipe": "G051",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        160
+      ],
+      "meta": {
+        "clearance": 150,
+        "ground": 400
+      },
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 87.5525096,
+          "sierra": 88.01375,
+          "delta": -0.4612404,
+          "percent": -0.524055
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 9.4002514,
+          "sierra": 9.38097,
+          "delta": 0.0192814,
+          "percent": 0.2055371
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 43.7762548,
+          "sierra": 44.00687,
+          "delta": -0.2306152,
+          "percent": -0.5240437
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 52.8603374,
+          "sierra": 53.11814,
+          "delta": -0.2578026,
+          "percent": -0.4853382
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 5.8719746,
+          "sierra": 5.845296,
+          "delta": 0.0266786,
+          "percent": 0.4564106
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 5.4333313,
+          "sierra": 5.407849,
+          "delta": 0.0254823,
+          "percent": 0.47121
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 3.0989155,
+          "sierra": 3.07082,
+          "delta": 0.0280955,
+          "percent": 0.9149187
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 2.6532232,
+          "sierra": 2.62839,
+          "delta": 0.0248332,
+          "percent": 0.944806
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 274.122726,
+          "sierra": 274.237,
+          "delta": -0.114274,
+          "percent": -0.0416698
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 36.2718297,
+          "sierra": 36.254,
+          "delta": 0.0178297,
+          "percent": 0.0491799
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 111.0846968,
+          "sierra": 110.043,
+          "delta": 1.0416968,
+          "percent": 0.9466271
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 6.5156251,
+          "sierra": 6.422,
+          "delta": 0.0936251,
+          "percent": 1.4578815
+        }
+      ]
+    },
+    {
+      "id": "BP2",
+      "recipe": "G051",
+      "inputs": [
+        185,
+        0,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        160
+      ],
+      "meta": {
+        "clearance": 150,
+        "ground": 400
+      },
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 85.1902089,
+          "sierra": 85.60661,
+          "delta": -0.4164011,
+          "percent": -0.4864123
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 9.9433001,
+          "sierra": 9.92351,
+          "delta": 0.0197901,
+          "percent": 0.1994262
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 42.5951044,
+          "sierra": 42.8033,
+          "delta": -0.2081956,
+          "percent": -0.4864007
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 52.0010877,
+          "sierra": 52.23438,
+          "delta": -0.2332923,
+          "percent": -0.446626
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 5.8372341,
+          "sierra": 5.812109,
+          "delta": 0.0251251,
+          "percent": 0.4322883
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 5.3776354,
+          "sierra": 5.354063,
+          "delta": 0.0235724,
+          "percent": 0.4402711
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 3.0623556,
+          "sierra": 3.03605,
+          "delta": 0.0263056,
+          "percent": 0.8664423
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 2.5991067,
+          "sierra": 2.57637,
+          "delta": 0.0227367,
+          "percent": 0.8825101
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 266.3017309,
+          "sierra": 266.382,
+          "delta": -0.0802691,
+          "percent": -0.0301331
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 37.2407896,
+          "sierra": 37.21,
+          "delta": 0.0307896,
+          "percent": 0.0827456
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 112.2521533,
+          "sierra": 111.27,
+          "delta": 0.9821533,
+          "percent": 0.8826757
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 6.998964,
+          "sierra": 6.908,
+          "delta": 0.090964,
+          "percent": 1.3167914
+        }
+      ]
+    },
+    {
+      "id": "FP1",
+      "recipe": "G075",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        160
+      ],
+      "meta": {
+        "clearance": 150,
+        "ground": 400
+      },
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 128.6411667,
+          "sierra": 129.40196,
+          "delta": -0.7607933,
+          "percent": -0.5879303
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 39.629643,
+          "sierra": 40.89841,
+          "delta": -1.268767,
+          "percent": -3.1022403
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 64.3205834,
+          "sierra": 64.70098,
+          "delta": -0.3803966,
+          "percent": -0.5879303
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 148.7660591,
+          "sierra": 154.24739,
+          "delta": -5.4813309,
+          "percent": -3.5535972
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 4.4252524,
+          "sierra": 4.446268,
+          "delta": -0.0210156,
+          "percent": -0.4726581
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 4.6549952,
+          "sierra": 4.629781,
+          "delta": 0.0252142,
+          "percent": 0.544609
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 1.7600195,
+          "sierra": 1.77678,
+          "delta": -0.0167605,
+          "percent": -0.9433054
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 1.9475108,
+          "sierra": 1.92647,
+          "delta": 0.0210408,
+          "percent": 1.0921961
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 478.8696801,
+          "sierra": 492.688,
+          "delta": -13.8183199,
+          "percent": -2.8046796
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 179.4576731,
+          "sierra": 193.137,
+          "delta": -13.6793269,
+          "percent": -7.0827066
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 29.7463842,
+          "sierra": 28.826,
+          "delta": 0.9203842,
+          "percent": 3.1928961
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 21.3126986,
+          "sierra": 21.366,
+          "delta": -0.0533014,
+          "percent": -0.2494681
+        }
+      ]
+    },
+    {
+      "id": "FP2",
+      "recipe": "G075",
+      "inputs": [
+        185,
+        0,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        160
+      ],
+      "meta": {
+        "clearance": 150,
+        "ground": 400
+      },
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 124.3833511,
+          "sierra": 125.05958,
+          "delta": -0.6762289,
+          "percent": -0.5407254
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 39.8975248,
+          "sierra": 41.1166,
+          "delta": -1.2190752,
+          "percent": -2.9649222
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 62.1916756,
+          "sierra": 62.52979,
+          "delta": -0.3381144,
+          "percent": -0.5407254
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 144.7604519,
+          "sierra": 149.85534,
+          "delta": -5.0948881,
+          "percent": -3.3998709
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 4.3945175,
+          "sierra": 4.414465,
+          "delta": -0.0199475,
+          "percent": -0.4518678
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 4.6098978,
+          "sierra": 4.5869,
+          "delta": 0.0229978,
+          "percent": 0.5013796
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 1.7356566,
+          "sierra": 1.75145,
+          "delta": -0.0157934,
+          "percent": -0.9017354
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 1.9099588,
+          "sierra": 1.89095,
+          "delta": 0.0190088,
+          "percent": 1.0052509
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 461.4247999,
+          "sierra": 474.174,
+          "delta": -12.7492001,
+          "percent": -2.6887177
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 174.7275326,
+          "sierra": 187.357,
+          "delta": -12.6294674,
+          "percent": -6.740857
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 30.3571686,
+          "sierra": 29.458,
+          "delta": 0.8991686,
+          "percent": 3.0523751
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 21.883432,
+          "sierra": 21.949,
+          "delta": -0.065568,
+          "percent": -0.2987291
+        }
+      ]
+    },
+    {
+      "id": "CC1",
+      "recipe": "G037",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        null,
+        15
+      ],
+      "meta": {
+        "clearance": 150,
+        "ground": 400
+      },
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 46.0514973,
+          "sierra": 46.04857,
+          "delta": 0.0029273,
+          "percent": 0.006357
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.8317608,
+          "sierra": 5.830726,
+          "delta": 0.0010348,
+          "percent": 0.0177473
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 268.5613164,
+          "sierra": 268.497,
+          "delta": 0.0643164,
+          "percent": 0.0239542
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 126.6356392,
+          "sierra": 126.621,
+          "delta": 0.0146392,
+          "percent": 0.0115614
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 3.0566155,
+          "sierra": 3.05553,
+          "delta": 0.0010855,
+          "percent": 0.0355254
+        }
+      ]
+    },
+    {
+      "id": "CC2",
+      "recipe": "G037",
+      "inputs": [
+        185,
+        0,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        null,
+        15
+      ],
+      "meta": {
+        "clearance": 150,
+        "ground": 400
+      },
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 44.8120583,
+          "sierra": 44.7851,
+          "delta": 0.0269583,
+          "percent": 0.0601949
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 5.8063495,
+          "sierra": 5.808151,
+          "delta": -0.0018015,
+          "percent": -0.0310165
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 260.1944732,
+          "sierra": 260.119,
+          "delta": 0.0754732,
+          "percent": 0.0290149
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 129.5711407,
+          "sierra": 129.689,
+          "delta": -0.1178593,
+          "percent": -0.0908784
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 3.0300358,
+          "sierra": 3.03192,
+          "delta": -0.0018842,
+          "percent": -0.0621464
+        }
+      ]
+    },
+    {
+      "id": "CD1",
+      "recipe": "G053",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        160,
+        15
+      ],
+      "meta": {
+        "clearance": 150,
+        "ground": 400
+      },
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 83.9454063,
+          "sierra": 83.95727,
+          "delta": -0.0118637,
+          "percent": -0.0141307
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 10.0567144,
+          "sierra": 10.06847,
+          "delta": -0.0117556,
+          "percent": -0.1167568
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 41.9727031,
+          "sierra": 41.97864,
+          "delta": -0.0059369,
+          "percent": -0.0141426
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 51.3587842,
+          "sierra": 51.37825,
+          "delta": -0.0194658,
+          "percent": -0.0378872
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 6.0463649,
+          "sierra": 6.043243,
+          "delta": 0.0031219,
+          "percent": 0.0516591
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 5.6707523,
+          "sierra": 5.669135,
+          "delta": 0.0016173,
+          "percent": 0.0285275
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 3.2857167,
+          "sierra": 3.28232,
+          "delta": 0.0033967,
+          "percent": 0.1034836
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 2.8901658,
+          "sierra": 2.88852,
+          "delta": 0.0016458,
+          "percent": 0.0569768
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 274.2753754,
+          "sierra": 274.237,
+          "delta": 0.0383754,
+          "percent": 0.0139935
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 36.2585741,
+          "sierra": 36.254,
+          "delta": 0.0045741,
+          "percent": 0.0126167
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 117.7279597,
+          "sierra": 117.623,
+          "delta": 0.1049597,
+          "percent": 0.089234
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 8.68888,
+          "sierra": 8.713,
+          "delta": -0.02412,
+          "percent": -0.276828
+        }
+      ]
+    },
+    {
+      "id": "CD2",
+      "recipe": "G053",
+      "inputs": [
+        185,
+        0,
+        35,
+        100,
+        4.1,
+        null,
+        null,
+        160,
+        15
+      ],
+      "meta": {
+        "clearance": 150,
+        "ground": 400
+      },
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 81.2660307,
+          "sierra": 81.2154,
+          "delta": 0.0506307,
+          "percent": 0.0623412
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 10.6830912,
+          "sierra": 10.71172,
+          "delta": -0.0286288,
+          "percent": -0.2672657
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 40.6330153,
+          "sierra": 40.6077,
+          "delta": 0.0253153,
+          "percent": 0.0623412
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 50.3531504,
+          "sierra": 50.35093,
+          "delta": 0.0022204,
+          "percent": 0.0044099
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 6.03053,
+          "sierra": 6.029519,
+          "delta": 0.001011,
+          "percent": 0.0167668
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 5.6412165,
+          "sierra": 5.64355,
+          "delta": -0.0023335,
+          "percent": -0.0413473
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 3.2685292,
+          "sierra": 3.26743,
+          "delta": 0.0010992,
+          "percent": 0.0336401
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 2.8601377,
+          "sierra": 2.8625,
+          "delta": -0.0023623,
+          "percent": -0.0825246
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 266.4379103,
+          "sierra": 266.382,
+          "delta": 0.0559103,
+          "percent": 0.0209888
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 37.218272,
+          "sierra": 37.21,
+          "delta": 0.008272,
+          "percent": 0.0222306
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 119.7647001,
+          "sierra": 119.75,
+          "delta": 0.0147001,
+          "percent": 0.0122756
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 9.5343115,
+          "sierra": 9.614,
+          "delta": -0.0796885,
+          "percent": -0.8288799
+        }
+      ]
+    },
+    {
+      "id": "CS1",
+      "recipe": "G047",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        100,
+        4.1
+      ],
+      "meta": {
+        "clearance": 150,
+        "ground": 400
+      },
+      "metrics": [
+        {
+          "quantity": "Z0 (ohm)",
+          "local": 30.6766516,
+          "sierra": 30.6908,
+          "delta": -0.0141484,
+          "percent": -0.0460998
+        },
+        {
+          "quantity": "Delay (ps/mm)",
+          "local": 6.7541581,
+          "sierra": 6.754158,
+          "delta": 1e-7,
+          "percent": 0.0000022
+        },
+        {
+          "quantity": "L (nH/m)",
+          "local": 207.1949563,
+          "sierra": 207.291,
+          "delta": -0.0960437,
+          "percent": -0.0463328
+        },
+        {
+          "quantity": "C (pF/m)",
+          "local": 220.1726003,
+          "sierra": 220.071,
+          "delta": 0.1016003,
+          "percent": 0.046167
+        },
+        {
+          "quantity": "Effective Dk",
+          "local": 4.1,
+          "sierra": 4.1,
+          "delta": 0,
+          "percent": 0
+        }
+      ]
+    },
+    {
+      "id": "CS2",
+      "recipe": "G063",
+      "inputs": [
+        185,
+        25.4,
+        35,
+        100,
+        4.1,
+        100,
+        4.1,
+        160
+      ],
+      "meta": {
+        "clearance": 150,
+        "ground": 400
+      },
+      "metrics": [
+        {
+          "quantity": "Zdiff (ohm)",
+          "local": 59.2264612,
+          "sierra": 59.268,
+          "delta": -0.0415388,
+          "percent": -0.0700864
+        },
+        {
+          "quantity": "Coupling (%)",
+          "local": 3.6720065,
+          "sierra": 3.66746,
+          "delta": 0.0045465,
+          "percent": 0.1239699
+        },
+        {
+          "quantity": "Zodd (ohm)",
+          "local": 29.6132306,
+          "sierra": 29.634,
+          "delta": -0.0207694,
+          "percent": -0.0700864
+        },
+        {
+          "quantity": "Zeven (ohm)",
+          "local": 31.8709331,
+          "sierra": 31.89038,
+          "delta": -0.0194469,
+          "percent": -0.0609804
+        },
+        {
+          "quantity": "Even delay (ps/mm)",
+          "local": 6.7541581,
+          "sierra": 6.754159,
+          "delta": -9e-7,
+          "percent": -0.0000126
+        },
+        {
+          "quantity": "Odd delay (ps/mm)",
+          "local": 6.7541581,
+          "sierra": 6.754159,
+          "delta": -9e-7,
+          "percent": -0.0000126
+        },
+        {
+          "quantity": "Even Dk",
+          "local": 4.1,
+          "sierra": 4.1,
+          "delta": 0,
+          "percent": 0
+        },
+        {
+          "quantity": "Odd Dk",
+          "local": 4.1,
+          "sierra": 4.1,
+          "delta": 0,
+          "percent": 0
+        },
+        {
+          "quantity": "Self L (nH/m)",
+          "local": 207.6368826,
+          "sierra": 207.773,
+          "delta": -0.1361174,
+          "percent": -0.0655125
+        },
+        {
+          "quantity": "Mutual L (nH/m)",
+          "local": 7.6244399,
+          "sierra": 7.62,
+          "delta": 0.0044399,
+          "percent": 0.0582667
+        },
+        {
+          "quantity": "Trace to reference C (pF/m)",
+          "local": 211.9221965,
+          "sierra": 211.793,
+          "delta": 0.1291965,
+          "percent": 0.0610013
+        },
+        {
+          "quantity": "Mutual C (pF/m)",
+          "local": 8.0784377,
+          "sierra": 8.063,
+          "delta": 0.0154377,
+          "percent": 0.1914633
+        }
+      ]
+    }
+  ],
+  "widths": [
+    {
+      "id": "M1",
+      "target": 50,
+      "sierraWidth": 182.88,
+      "sierraZ": 50.04861,
+      "localAtSierra": 49.87316651779938,
+      "localWidth": 182.091893184826,
+      "localZ": 49.991528274268255,
+      "gridWidth": 180,
+      "gridZ": 50.309353598757326
+    },
+    {
+      "id": "D1",
+      "target": 100,
+      "sierraWidth": 147.32,
+      "sierraZ": 99.98677,
+      "localAtSierra": 99.46479502741573,
+      "localWidth": 145.69687904373959,
+      "localZ": 99.99501388227065,
+      "gridWidth": 145,
+      "gridZ": 100.22306160861471
+    }
+  ],
+  "defaultZ": 70.08639579213106,
+  "trials": {
+    "before": [
+      {
+        "id": "CP1",
+        "old": 47.5886311,
+        "percent": -0.693162259394664
+      },
+      {
+        "id": "CP2",
+        "old": 46.6668776,
+        "percent": -0.35598886269686547
+      },
+      {
+        "id": "CP3",
+        "old": 43.503772,
+        "percent": -1.5443255409217649
+      },
+      {
+        "id": "UF1",
+        "old": 87.976257,
+        "percent": -2.9604316955435417
+      },
+      {
+        "id": "UF2",
+        "old": 86.156123,
+        "percent": -1.7608103319074253
+      },
+      {
+        "id": "UF3",
+        "old": 65.4582704,
+        "percent": -3.413306356416368
+      },
+      {
+        "id": "BP1",
+        "old": 87.4391469,
+        "percent": -0.6528560594225352
+      },
+      {
+        "id": "BP2",
+        "old": 85.1902089,
+        "percent": -0.48641232259986067
+      },
+      {
+        "id": "FP1",
+        "old": 128.2117004,
+        "percent": -0.9198157431309362
+      },
+      {
+        "id": "FP2",
+        "old": 124.3833511,
+        "percent": -0.5407253886507535
+      },
+      {
+        "id": "CC1",
+        "old": 45.8722349,
+        "percent": -0.3829328467745974
+      },
+      {
+        "id": "CC2",
+        "old": 44.8120583,
+        "percent": 0.060194796930224115
+      },
+      {
+        "id": "CD1",
+        "old": 83.8164872,
+        "percent": -0.16768387061656398
+      },
+      {
+        "id": "CD2",
+        "old": 81.2660307,
+        "percent": 0.06234125547617264
+      },
+      {
+        "id": "CS1",
+        "old": 30.6423607,
+        "percent": -0.15783003375603455
+      },
+      {
+        "id": "CS2",
+        "old": 59.1952663,
+        "percent": -0.12272001754741746
+      }
+    ],
+    "unbacked": [
+      {
+        "id": "UF1",
+        "inductance": [
+          {
+            "bem": 409.6982014996146,
+            "coarse": 409.7127496900399,
+            "local": 409.5162473,
+            "sierra": 417.856,
+            "localPct": -0.04441176430567406,
+            "sierraPct": 1.9911726413553987
+          }
+        ],
+        "bem": 89.06692676684489,
+        "bemCoarse": 89.07807832845994,
+        "bemC": [
+          51.64533784799063
+        ],
+        "localPct": -0.07572784791536336,
+        "sierraPct": 1.7888382264787062,
+        "fine": 88.70766269140725,
+        "expanded": 88.70652537943978,
+        "dense": 88.90483319504155,
+        "boxPct": -0.0012820898814824844,
+        "meshPct": 0.223554935506165
+      },
+      {
+        "id": "UF2",
+        "inductance": [
+          {
+            "bem": 392.99062621147,
+            "coarse": 393.0031496743103,
+            "local": 392.8305739,
+            "sierra": 400.414,
+            "localPct": -0.04072675040952545,
+            "sierraPct": 1.8889442377018506
+          }
+        ],
+        "bem": 86.2132393485962,
+        "bemCoarse": 86.22209750878766,
+        "bemC": [
+          52.87303795658497
+        ],
+        "localPct": -0.06625008992559023,
+        "sierraPct": 1.7249330411895913,
+        "fine": 85.87939768439453,
+        "expanded": 85.87831533194263,
+        "dense": 86.06575251964261,
+        "boxPct": -0.0012603167710567575,
+        "meshPct": 0.2182590412672658
+      },
+      {
+        "id": "UF3",
+        "inductance": [
+          {
+            "bem": 315.02753747965755,
+            "coarse": 315.0465322910027,
+            "local": 314.8195814,
+            "sierra": 319.002,
+            "localPct": -0.06601203225637953,
+            "sierraPct": 1.2616238415662728
+          }
+        ],
+        "bem": 66.97772407785962,
+        "bemCoarse": 66.99160157155139,
+        "bemC": [
+          70.22435296736788
+        ],
+        "localPct": -0.11261785750130704,
+        "sierraPct": 1.1851640721885603,
+        "fine": 66.672319669728,
+        "expanded": 66.67192939885366,
+        "dense": 66.83523308769165,
+        "boxPct": -0.0005853566761526707,
+        "meshPct": 0.24493619775280973
+      },
+      {
+        "id": "FP1",
+        "inductance": [
+          {
+            "bem": 479.12623058848783,
+            "coarse": 479.1409524496627,
+            "local": 478.8696801,
+            "sierra": 492.688,
+            "localPct": -0.05354549012537291,
+            "sierraPct": 2.8305211749427572
+          },
+          {
+            "bem": 179.59556678672712,
+            "coarse": 179.60130530146355,
+            "local": 179.4576731,
+            "sierra": 193.137,
+            "localPct": -0.07678011723467604,
+            "sierraPct": 7.539959619021985
+          }
+        ],
+        "bem": 128.72571398275798,
+        "bemCoarse": 128.73901178088855,
+        "bemEven": 148.90271235829573,
+        "bemC": [
+          51.00749448174989,
+          -21.29789362935052
+        ],
+        "localPct": -0.06568018163743972,
+        "sierraPct": 0.5253387192962977,
+        "fine": 128.23770044979636,
+        "expanded": 128.23575323828868,
+        "dense": 128.50606484427902,
+        "boxPct": -0.0015184391960021415,
+        "meshPct": 0.21079269951185253
+      },
+      {
+        "id": "FP2",
+        "inductance": [
+          {
+            "bem": 461.65195582350685,
+            "coarse": 461.664632045205,
+            "local": 461.4247999,
+            "sierra": 474.174,
+            "localPct": -0.049205017035325316,
+            "sierraPct": 2.7124425703246358
+          },
+          {
+            "bem": 174.8523736498552,
+            "coarse": 174.85759196391373,
+            "local": 174.7275326,
+            "sierra": 187.357,
+            "localPct": -0.07139797261500602,
+            "sierraPct": 7.151533656149001
+          }
+        ],
+        "bem": 124.45312385980775,
+        "bemCoarse": 124.46346925777675,
+        "bemEven": 144.88034018699403,
+        "bemC": [
+          52.19554202601206,
+          -21.87182411379102
+        ],
+        "localPct": -0.05606348610931455,
+        "sierraPct": 0.48729684027490894,
+        "fine": 124.002493231601,
+        "expanded": 124.00068069792009,
+        "dense": 124.25447933325975,
+        "boxPct": -0.0014616913206033644,
+        "meshPct": 0.20467519525795286
+      }
+    ],
+    "widthSweep": [
+      {
+        "width": 200,
+        "sierra": 94.81036,
+        "local": 91.02164258430219,
+        "percent": -3.9961006536604393,
+        "localL": 422.4860965811793,
+        "sierraL": 445.29699999999997,
+        "bemL": 422.6914549722976,
+        "bem": 91.0946805698496,
+        "sierraDelay": 4.696714999999999,
+        "sierraC": 49.538,
+        "sierraDk": 1.98258,
+        "localC": 50.994470234183716,
+        "localDk": 1.936319021353394
+      },
+      {
+        "width": 400,
+        "sierra": 90.66019,
+        "local": 88.99947833345546,
+        "percent": -1.8317981316215426,
+        "localL": 409.51624727783405,
+        "sierraL": 417.856,
+        "bemL": 409.6982014996146,
+        "bem": 89.06692676684489,
+        "sierraDelay": 4.60903,
+        "sierraC": 50.839,
+        "sierraDk": 1.90924,
+        "localC": 51.7006751691707,
+        "localDk": 1.9028684141807832
+      },
+      {
+        "width": 800,
+        "sierra": 88.78722,
+        "local": 88.00833851054645,
+        "percent": -0.8772450465884041,
+        "localL": 403.0454939573397,
+        "sierraL": 405.73199999999997,
+        "bemL": 403.2307488042401,
+        "bem": 88.07608437919791,
+        "sierraDelay": 4.569711,
+        "sierraC": 51.468,
+        "sierraDk": 1.8768,
+        "localC": 52.036302042177404,
+        "localDk": 1.8849589721579116
+      },
+      {
+        "width": 1600,
+        "sierra": 88.08136,
+        "local": 87.60690157456166,
+        "percent": -0.5386592866394646,
+        "localL": 400.4638301492569,
+        "sierraL": 401.33400000000006,
+        "bemL": 400.6541840373339,
+        "bem": 87.67665822770559,
+        "sierraDelay": 4.556396,
+        "sierraC": 51.729,
+        "sierraDk": 1.86588,
+        "localC": 52.177907107027686,
+        "localDk": 1.8779817082259236
+      },
+      {
+        "width": 2540,
+        "sierra": 87.90071,
+        "local": 87.49994108274146,
+        "percent": -0.45593365202458713,
+        "localL": 399.78795448770063,
+        "sierraL": 400.26200000000006,
+        "bemL": 399.98169322993334,
+        "bem": 87.57264418612317,
+        "sierraDelay": 4.553571,
+        "sierraC": 51.803999999999995,
+        "sierraDk": 1.86357,
+        "localC": 52.21727253874481,
+        "localDk": 1.8762266234214402
+      }
+    ],
+    "airCheck": {
+      "local": 122.76988236235768,
+      "sierra": 125.26995,
+      "bem": 122.82443086574874,
+      "readings": [
+        125.26995,
+        33.35641,
+        4.17856,
+        0.26628,
+        1
+      ]
+    }
+  }
+}
