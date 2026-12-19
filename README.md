@@ -8,8 +8,8 @@ Fieldline is an offline PCB trace impedance calculator for microstrip, stripline
 
 ## Run
 
-- Save [dist/index.html](dist/index.html) using GitHub’s **Download raw file** button, then open it in Chrome or Edge. You can also put that one file on a static host. It includes its own styles, scripts, worker and licenses. A server policy must allow its inline script and styles and a blob worker.
-- On Windows x64, run `Fieldline.exe` directly. It needs the [Microsoft Edge WebView2 Runtime](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution). No companion DLL is needed.
+- Save [dist/index.html](dist/index.html) using GitHub’s **Download raw file** button, then open it in a browser. You can also put that one file on a static host. It includes its own styles, scripts, worker and licenses. A server policy must allow its inline script and styles and a blob worker.
+- On Windows x64, run `Fieldline.exe` directly. It needs the [Microsoft Edge WebView2 Runtime](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution).
 - For a local HTTP preview, run `npm start` and open [127.0.0.1:4174](http://127.0.0.1:4174/). Set `TRACE_PORT` to choose another port.
 
 ## Use
